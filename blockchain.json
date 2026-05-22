@@ -1,0 +1,73 @@
+{
+  "difficulty": 2,
+  "miningReward": 100,
+  "chain": [
+    {
+      "timestamp": 1779469764120,
+      "transactions": [],
+      "previousHash": "0",
+      "nonce": 0,
+      "hash": "76c1f7c4bd52a84f8fa543d887f05f7b09da3dd254b4efcad8cdf436001de33e"
+    },
+    {
+      "timestamp": 1779469764144,
+      "transactions": [
+        {
+          "fromAddress": "eyJrdHkiOiJFQyIsIngiOiIzLTI5bFQ4dFkzWFNiYjd4YzdFdTV0Mmx2M2dFS01kV0c3VlY1SzBuTGNrIiwieSI6InhmNUxFVGp2VE93VlJjbmg0dlhfRDY1ZzF6djk0TkJFVXRsWWZTdlJSZlUiLCJjcnYiOiJzZWNwMjU2azEifQ",
+          "toAddress": "eyJrdHkiOiJFQyIsIngiOiJVcnBFUW5GMUFCTWNyVEF1TUd0bG0yc3pnMzQ2VXdaOGg4eXJJZEJYY1A0IiwieSI6ImtISmV5QzFCSGhzVU00a25PZ0R2YURMQUtvc2JqZnVveGpIdkdVMU5WQ0UiLCJjcnYiOiJzZWNwMjU2azEifQ",
+          "amount": 100,
+          "timestamp": 1779469764126,
+          "signature": "304402200ea79aead1d56dd37e34c78512a010197697833d9f5c9b9c226405902bb4083d02200fd0f8a79a811ab157317f50107830f68fa6b27d0effbefd7884d5ccb9d2c697"
+        },
+        {
+          "fromAddress": "eyJrdHkiOiJFQyIsIngiOiJVcnBFUW5GMUFCTWNyVEF1TUd0bG0yc3pnMzQ2VXdaOGg4eXJJZEJYY1A0IiwieSI6ImtISmV5QzFCSGhzVU00a25PZ0R2YURMQUtvc2JqZnVveGpIdkdVMU5WQ0UiLCJjcnYiOiJzZWNwMjU2azEifQ",
+          "toAddress": "eyJrdHkiOiJFQyIsIngiOiIzLTI5bFQ4dFkzWFNiYjd4YzdFdTV0Mmx2M2dFS01kV0c3VlY1SzBuTGNrIiwieSI6InhmNUxFVGp2VE93VlJjbmg0dlhfRDY1ZzF6djk0TkJFVXRsWWZTdlJSZlUiLCJjcnYiOiJzZWNwMjU2azEifQ",
+          "amount": 50,
+          "timestamp": 1779469764134,
+          "signature": "304502210086b416a0a1b6edbe630eeb75eb2c7d21c1ca2dc7150f0268345d555817bc49890220647f43f1aaffe2bb296ffb6b529eade842baa7da9855139e121c9b5f78bacd86"
+        },
+        {
+          "fromAddress": null,
+          "toAddress": "genesis-miner",
+          "amount": 100,
+          "timestamp": 1779469764144,
+          "signature": ""
+        }
+      ],
+      "previousHash": "76c1f7c4bd52a84f8fa543d887f05f7b09da3dd254b4efcad8cdf436001de33e",
+      "nonce": 65,
+      "hash": "00534229b33542b49a13a40bbfda598ed21ccbfd7669495d5828c0b0138c1079"
+    },
+    {
+      "timestamp": 1779469996115,
+      "transactions": [
+        {
+          "fromAddress": null,
+          "toAddress": "miner1",
+          "amount": 100,
+          "timestamp": 1779469996115,
+          "signature": ""
+        }
+      ],
+      "previousHash": "00534229b33542b49a13a40bbfda598ed21ccbfd7669495d5828c0b0138c1079",
+      "nonce": 89,
+      "hash": "005dbc9b51f895f0004068c7187bbfa7bad8f2fc528f688126e7e8db4cf1f5e2"
+    },
+    {
+      "timestamp": 1779469998460,
+      "transactions": [
+        {
+          "fromAddress": null,
+          "toAddress": "miner1",
+          "amount": 100,
+          "timestamp": 1779469998460,
+          "signature": ""
+        }
+      ],
+      "previousHash": "005dbc9b51f895f0004068c7187bbfa7bad8f2fc528f688126e7e8db4cf1f5e2",
+      "nonce": 220,
+      "hash": "001a8987d00a702d91500e9109afabfd939e5ef31def3411dacd74b79607b68a"
+    }
+  ],
+  "pendingTransactions": []
+}
